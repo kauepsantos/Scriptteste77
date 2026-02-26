@@ -1,2 +1,1 @@
-# Scriptteste77
-Oko
+print("hello")
